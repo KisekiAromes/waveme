@@ -64,3 +64,7 @@ range is 5 to 3,600 seconds.
 
 - `rpm_velocity_reader_1.0.0.ino` contains the firmware.
 - `PATCH_NOTES.txt` records the promotion from PRE11 to 1.0.0.
+
+
+## Note
+This code is made with Claude and Chatgpt while being guided and thoroughly checked the errors and bugs.
