@@ -1,0 +1,50 @@
+# Build directories
+build/
+.build/
+out/
+
+# Compiled files
+*.o
+*.a
+*.elf
+*.bin
+*.hex
+*.map
+*.eep
+*.d
+*.lst
+
+# Arduino CLI and IDE generated files
+compile_commands.json
+build.options.json
+includes.cache
+libraries.cache
+sketch.json
+
+# PlatformIO
+.pio/
+.piolibdeps/
+
+# Language server caches
+.cache/
+.clangd/
+
+# Sensitive information
+.env
+.env.*
+secrets.h
+arduino_secrets.h
+
+# Editor-specific files
+.vscode/
+.idea/
+*.swp
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
