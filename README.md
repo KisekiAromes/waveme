@@ -67,4 +67,4 @@ range is 5 to 3,600 seconds.
 
 
 ## Note
-This code is made with Claude and Chatgpt while being guided and thoroughly checked the errors and bugs.
+This code is made with Claude and Chatgpt while being guided and thoroughly checked for errors and bugs. 
