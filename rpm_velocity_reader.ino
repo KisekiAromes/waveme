@@ -60,7 +60,7 @@
 // ===========================================================================
 // SECTION 0: FIRMWARE VERSION (edit this for each new build)
 // ===========================================================================
-#define FW_VERSION  "1.0 PRE11"     // shown on the OLED and printed at boot
+#define FW_VERSION  "1.0.0"     // shown on the OLED and printed at boot
 #define SHOW_VERSION 1               // 1 = show it at the bottom-right of the display, 0 = hide it (still printed on Serial)
 
 // ===========================================================================
@@ -85,7 +85,6 @@
 #include "driver/rtc_io.h"
 #include "esp_system.h"
 
-//
 // ===========================================================================
 // SECTION 2: PIN DEFINITIONS
 // ===========================================================================
